@@ -1,0 +1,41 @@
+# Checks the mod on every push. A tag v* packages it into a draft GitHub release; publishing
+# that release uploads the ZIP to mod.io (needs ModioResourceId in modinfo.json and the
+# MODIO_TOKEN secret). Pattern from the mod loader's docs (docs/github-actions.md).
+name: Build and publish
+on:
+  push:
+    branches: [master]
+    tags: ["v*"]
+  pull_request:
+  release:
+    types: [released]
+permissions:
+  contents: read
+jobs:
+  build:
+    if: github.event_name != 'release'
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: jakobharder/anno-mod-build@v1
+        with:
+          mods: "mod/modinfo.json"
+          package: ${{ github.ref_type == 'tag' }}
+      - uses: softprops/action-gh-release@v2
+        if: github.ref_type == 'tag'
+        with:
+          draft: true
+          files: out/*.zip
+          fail_on_unmatched_files: true
+  modio:
+    if: github.event_name == 'release'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: modio-${{ github.event.release.id }}
+      cancel-in-progress: false
+    steps:
+      - uses: jakobharder/anno-modio-upload@v1
+        with:
+          modio-token: ${{ secrets.MODIO_TOKEN }}

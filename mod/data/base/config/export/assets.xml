@@ -25690,7 +25690,7 @@
       <Standard>
       <GUID>2001106811</GUID>
       <Name>Agriculture Overhaul farms1 Effect</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_farms1.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_farms1.png</IconFilename>
       
       </Standard>
       <Effect>
@@ -25721,7 +25721,7 @@
       <Standard>
       <GUID>2001106812</GUID>
       <Name>Agriculture Overhaul farms1 Buff</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_farms1.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_farms1.png</IconFilename>
       </Standard>
       <Text>
       <OasisId>2001106860</OasisId>
@@ -25758,7 +25758,7 @@
       <Standard>
       <GUID>2001106810</GUID>
       <Name>Agriculture Overhaul Tech farms1</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_farms1.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_farms1.png</IconFilename>
       </Standard>
       <Tech>
       <VisibleTechName>2001106860</VisibleTechName>
@@ -25799,7 +25799,7 @@
       <Standard>
       <GUID>2001106814</GUID>
       <Name>Agriculture Overhaul plantations1 Effect</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_plantations1.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_plantations1.png</IconFilename>
       
       </Standard>
       <Effect>
@@ -25830,7 +25830,7 @@
       <Standard>
       <GUID>2001106815</GUID>
       <Name>Agriculture Overhaul plantations1 Buff</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_plantations1.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_plantations1.png</IconFilename>
       </Standard>
       <Text>
       <OasisId>2001106862</OasisId>
@@ -25867,7 +25867,7 @@
       <Standard>
       <GUID>2001106813</GUID>
       <Name>Agriculture Overhaul Tech plantations1</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_plantations1.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_plantations1.png</IconFilename>
       </Standard>
       <Tech>
       <VisibleTechName>2001106862</VisibleTechName>
@@ -25908,7 +25908,7 @@
       <Standard>
       <GUID>2001106817</GUID>
       <Name>Agriculture Overhaul farms2 Effect</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_farms2.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_farms2.png</IconFilename>
       
       </Standard>
       <Effect>
@@ -25939,7 +25939,7 @@
       <Standard>
       <GUID>2001106818</GUID>
       <Name>Agriculture Overhaul farms2 Buff</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_farms2.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_farms2.png</IconFilename>
       </Standard>
       <Text>
       <OasisId>2001106864</OasisId>
@@ -25976,7 +25976,7 @@
       <Standard>
       <GUID>2001106816</GUID>
       <Name>Agriculture Overhaul Tech farms2</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_farms2.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_farms2.png</IconFilename>
       </Standard>
       <Tech>
       <VisibleTechName>2001106864</VisibleTechName>
@@ -26017,7 +26017,7 @@
       <Standard>
       <GUID>2001106820</GUID>
       <Name>Agriculture Overhaul plantations2 Effect</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_plantations2.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_plantations2.png</IconFilename>
       
       </Standard>
       <Effect>
@@ -26048,7 +26048,7 @@
       <Standard>
       <GUID>2001106821</GUID>
       <Name>Agriculture Overhaul plantations2 Buff</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_plantations2.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_plantations2.png</IconFilename>
       </Standard>
       <Text>
       <OasisId>2001106866</OasisId>
@@ -26085,7 +26085,7 @@
       <Standard>
       <GUID>2001106819</GUID>
       <Name>Agriculture Overhaul Tech plantations2</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_plantations2.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_plantations2.png</IconFilename>
       </Standard>
       <Tech>
       <VisibleTechName>2001106866</VisibleTechName>
@@ -26126,7 +26126,7 @@
       <Standard>
       <GUID>2001106822</GUID>
       <Name>Agriculture Overhaul Tech capstone</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_capstone.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_capstone.png</IconFilename>
       </Standard>
       <Tech>
       <VisibleTechName>2001106868</VisibleTechName>
@@ -26160,7 +26160,7 @@
       <Standard>
       <GUID>2001106825</GUID>
       <Name>Agriculture Overhaul Tech dungPits</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_dung_pits.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_dung_pits.png</IconFilename>
       </Standard>
       <Tech>
       <VisibleTechName>2001106870</VisibleTechName>
@@ -26209,7 +26209,7 @@
       <Standard>
       <GUID>2001106829</GUID>
       <Name>Agriculture Overhaul fisheries Effect</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_fisheries.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_fisheries.png</IconFilename>
       
       </Standard>
       <Effect>
@@ -26240,7 +26240,7 @@
       <Standard>
       <GUID>2001106830</GUID>
       <Name>Agriculture Overhaul fisheries Buff</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_fisheries.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_fisheries.png</IconFilename>
       </Standard>
       <Text>
       <OasisId>2001106872</OasisId>
@@ -26271,7 +26271,7 @@
     </Asset>
   </ModOp>
   <ModOp Type="replace" GUID="37858" Path="/Values/Standard/IconFilename">
-    <IconFilename>data/iamstormcoder/agriculture/icons/tech_fisheries.png</IconFilename>
+    <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_fisheries.png</IconFilename>
   </ModOp>
   <ModOp Type="replace" GUID="37858" Path="/Values/Tech/Rewards/Effects/Item[EffectAsset='51795']/EffectAsset">
     <EffectAsset>2001106829</EffectAsset>
@@ -26418,7 +26418,7 @@
       <Standard>
       <GUID>2001106601</GUID>
       <Name>Agriculture Overhaul celtic1 Effect</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_celtic1.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_celtic1.png</IconFilename>
       
       </Standard>
       <Effect>
@@ -26449,7 +26449,7 @@
       <Standard>
       <GUID>2001106602</GUID>
       <Name>Agriculture Overhaul celtic1 Buff</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_celtic1.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_celtic1.png</IconFilename>
       </Standard>
       <Text>
       <OasisId>2001106630</OasisId>
@@ -26486,7 +26486,7 @@
       <Standard>
       <GUID>2001106600</GUID>
       <Name>Agriculture Overhaul Tech celtic1</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_celtic1.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_celtic1.png</IconFilename>
       </Standard>
       <Tech>
       <VisibleTechName>2001106630</VisibleTechName>
@@ -26532,7 +26532,7 @@
       <Standard>
       <GUID>2001106604</GUID>
       <Name>Agriculture Overhaul celtic2 Effect</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_celtic2.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_celtic2.png</IconFilename>
       
       </Standard>
       <Effect>
@@ -26563,7 +26563,7 @@
       <Standard>
       <GUID>2001106605</GUID>
       <Name>Agriculture Overhaul celtic2 Buff</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_celtic2.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_celtic2.png</IconFilename>
       </Standard>
       <Text>
       <OasisId>2001106632</OasisId>
@@ -26600,7 +26600,7 @@
       <Standard>
       <GUID>2001106603</GUID>
       <Name>Agriculture Overhaul Tech celtic2</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_celtic2.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_celtic2.png</IconFilename>
       </Standard>
       <Tech>
       <VisibleTechName>2001106632</VisibleTechName>
@@ -26646,7 +26646,7 @@
       <Standard>
       <GUID>2001106606</GUID>
       <Name>Agriculture Overhaul Tech celticCapstone</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_celtic_capstone.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_celtic_capstone.png</IconFilename>
       </Standard>
       <Tech>
       <VisibleTechName>2001106634</VisibleTechName>
@@ -26685,7 +26685,7 @@
       <Standard>
       <GUID>2001106610</GUID>
       <Name>Agriculture Overhaul romanoCeltic1 Effect</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_romano_celtic1.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_romano_celtic1.png</IconFilename>
       
       </Standard>
       <Effect>
@@ -26716,7 +26716,7 @@
       <Standard>
       <GUID>2001106611</GUID>
       <Name>Agriculture Overhaul romanoCeltic1 Buff</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_romano_celtic1.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_romano_celtic1.png</IconFilename>
       </Standard>
       <Text>
       <OasisId>2001106636</OasisId>
@@ -26753,7 +26753,7 @@
       <Standard>
       <GUID>2001106609</GUID>
       <Name>Agriculture Overhaul Tech romanoCeltic1</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_romano_celtic1.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_romano_celtic1.png</IconFilename>
       </Standard>
       <Tech>
       <VisibleTechName>2001106636</VisibleTechName>
@@ -26799,7 +26799,7 @@
       <Standard>
       <GUID>2001106613</GUID>
       <Name>Agriculture Overhaul romanoCeltic2 Effect</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_romano_celtic2.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_romano_celtic2.png</IconFilename>
       
       </Standard>
       <Effect>
@@ -26830,7 +26830,7 @@
       <Standard>
       <GUID>2001106614</GUID>
       <Name>Agriculture Overhaul romanoCeltic2 Buff</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_romano_celtic2.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_romano_celtic2.png</IconFilename>
       </Standard>
       <Text>
       <OasisId>2001106638</OasisId>
@@ -26867,7 +26867,7 @@
       <Standard>
       <GUID>2001106612</GUID>
       <Name>Agriculture Overhaul Tech romanoCeltic2</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_romano_celtic2.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_romano_celtic2.png</IconFilename>
       </Standard>
       <Tech>
       <VisibleTechName>2001106638</VisibleTechName>
@@ -26913,7 +26913,7 @@
       <Standard>
       <GUID>2001106615</GUID>
       <Name>Agriculture Overhaul Tech romanoCelticCapstone</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_romano_celtic_capstone.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_romano_celtic_capstone.png</IconFilename>
       </Standard>
       <Tech>
       <VisibleTechName>2001106640</VisibleTechName>
@@ -26952,7 +26952,7 @@
       <Standard>
       <GUID>2001106618</GUID>
       <Name>Agriculture Overhaul Tech marling</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_marling.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_marling.png</IconFilename>
       </Standard>
       <Tech>
       <VisibleTechName>2001106646</VisibleTechName>
@@ -26998,7 +26998,7 @@
       <Standard>
       <GUID>2001106619</GUID>
       <Name>Agriculture Overhaul Tech middenManuring</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_midden_manuring.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_midden_manuring.png</IconFilename>
       </Standard>
       <Tech>
       <VisibleTechName>2001106648</VisibleTechName>
@@ -27168,7 +27168,7 @@
       <Standard>
       <GUID>2001106401</GUID>
       <Name>Agriculture Overhaul egyptian1 Effect</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_egyptian1.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_egyptian1.png</IconFilename>
       
       </Standard>
       <Effect>
@@ -27199,7 +27199,7 @@
       <Standard>
       <GUID>2001106402</GUID>
       <Name>Agriculture Overhaul egyptian1 Buff</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_egyptian1.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_egyptian1.png</IconFilename>
       </Standard>
       <Text>
       <OasisId>2001106430</OasisId>
@@ -27236,7 +27236,7 @@
       <Standard>
       <GUID>2001106400</GUID>
       <Name>Agriculture Overhaul Tech egyptian1</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_egyptian1.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_egyptian1.png</IconFilename>
       </Standard>
       <Tech>
       <VisibleTechName>2001106430</VisibleTechName>
@@ -27282,7 +27282,7 @@
       <Standard>
       <GUID>2001106404</GUID>
       <Name>Agriculture Overhaul egyptian2 Effect</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_egyptian2.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_egyptian2.png</IconFilename>
       
       </Standard>
       <Effect>
@@ -27313,7 +27313,7 @@
       <Standard>
       <GUID>2001106405</GUID>
       <Name>Agriculture Overhaul egyptian2 Buff</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_egyptian2.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_egyptian2.png</IconFilename>
       </Standard>
       <Text>
       <OasisId>2001106432</OasisId>
@@ -27350,7 +27350,7 @@
       <Standard>
       <GUID>2001106403</GUID>
       <Name>Agriculture Overhaul Tech egyptian2</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_egyptian2.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_egyptian2.png</IconFilename>
       </Standard>
       <Tech>
       <VisibleTechName>2001106432</VisibleTechName>
@@ -27396,7 +27396,7 @@
       <Standard>
       <GUID>2001106406</GUID>
       <Name>Agriculture Overhaul Tech egyptianCapstone</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_egyptian_capstone.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_egyptian_capstone.png</IconFilename>
       </Standard>
       <Tech>
       <VisibleTechName>2001106434</VisibleTechName>
@@ -27435,7 +27435,7 @@
       <Standard>
       <GUID>2001106410</GUID>
       <Name>Agriculture Overhaul grecoRoman1 Effect</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_greco_roman1.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_greco_roman1.png</IconFilename>
       
       </Standard>
       <Effect>
@@ -27466,7 +27466,7 @@
       <Standard>
       <GUID>2001106411</GUID>
       <Name>Agriculture Overhaul grecoRoman1 Buff</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_greco_roman1.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_greco_roman1.png</IconFilename>
       </Standard>
       <Text>
       <OasisId>2001106436</OasisId>
@@ -27503,7 +27503,7 @@
       <Standard>
       <GUID>2001106409</GUID>
       <Name>Agriculture Overhaul Tech grecoRoman1</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_greco_roman1.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_greco_roman1.png</IconFilename>
       </Standard>
       <Tech>
       <VisibleTechName>2001106436</VisibleTechName>
@@ -27549,7 +27549,7 @@
       <Standard>
       <GUID>2001106413</GUID>
       <Name>Agriculture Overhaul grecoRoman2 Effect</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_greco_roman2.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_greco_roman2.png</IconFilename>
       
       </Standard>
       <Effect>
@@ -27580,7 +27580,7 @@
       <Standard>
       <GUID>2001106414</GUID>
       <Name>Agriculture Overhaul grecoRoman2 Buff</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_greco_roman2.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_greco_roman2.png</IconFilename>
       </Standard>
       <Text>
       <OasisId>2001106438</OasisId>
@@ -27617,7 +27617,7 @@
       <Standard>
       <GUID>2001106412</GUID>
       <Name>Agriculture Overhaul Tech grecoRoman2</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_greco_roman2.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_greco_roman2.png</IconFilename>
       </Standard>
       <Tech>
       <VisibleTechName>2001106438</VisibleTechName>
@@ -27663,7 +27663,7 @@
       <Standard>
       <GUID>2001106415</GUID>
       <Name>Agriculture Overhaul Tech grecoRomanCapstone</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_greco_roman_capstone.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_greco_roman_capstone.png</IconFilename>
       </Standard>
       <Tech>
       <VisibleTechName>2001106440</VisibleTechName>
@@ -27702,7 +27702,7 @@
       <Standard>
       <GUID>2001106423</GUID>
       <Name>Agriculture Overhaul Tech grecoRomanCompost</Name>
-      <IconFilename>data/iamstormcoder/agriculture/icons/tech_greco_roman_compost.png</IconFilename>
+      <IconFilename>data/iamstormcoder/agriculture/icons/icon_tech_greco_roman_compost.png</IconFilename>
       </Standard>
       <Tech>
       <VisibleTechName>2001106448</VisibleTechName>
