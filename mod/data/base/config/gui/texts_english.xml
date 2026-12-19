@@ -1,0 +1,780 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <LineId>2001106901</LineId>
+      <Text>The grade of this island's land for this product. Placed by Agriculture Overhaul.</Text>
+    </Text>
+    <Text>
+      <LineId>2001105017</LineId>
+      <Text>Grape Fertility, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105014</LineId>
+      <Text>Grape Fertility, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105015</LineId>
+      <Text>Grape Fertility, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105049</LineId>
+      <Text>Olive Fertility, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105046</LineId>
+      <Text>Olive Fertility, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105047</LineId>
+      <Text>Olive Fertility, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105081</LineId>
+      <Text>Flax Fertility, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105078</LineId>
+      <Text>Flax Fertility, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105079</LineId>
+      <Text>Flax Fertility, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105113</LineId>
+      <Text>Wheat Fertility, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105110</LineId>
+      <Text>Wheat Fertility, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105111</LineId>
+      <Text>Wheat Fertility, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105145</LineId>
+      <Text>Lavender Fertility, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105142</LineId>
+      <Text>Lavender Fertility, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105143</LineId>
+      <Text>Lavender Fertility, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105144</LineId>
+      <Text>Lavender Fertility, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001105177</LineId>
+      <Text>Sandarac Fertility, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105174</LineId>
+      <Text>Sandarac Fertility, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105175</LineId>
+      <Text>Sandarac Fertility, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105176</LineId>
+      <Text>Sandarac Fertility, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001105209</LineId>
+      <Text>Resin Fertility, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105206</LineId>
+      <Text>Resin Fertility, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105207</LineId>
+      <Text>Resin Fertility, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105208</LineId>
+      <Text>Resin Fertility, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001105241</LineId>
+      <Text>Mackerel Population, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105238</LineId>
+      <Text>Mackerel Population, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105239</LineId>
+      <Text>Mackerel Population, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105240</LineId>
+      <Text>Mackerel Population, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001105273</LineId>
+      <Text>Murex Snail Population, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105270</LineId>
+      <Text>Murex Snail Population, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105271</LineId>
+      <Text>Murex Snail Population, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105272</LineId>
+      <Text>Murex Snail Population, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001105305</LineId>
+      <Text>Oyster Population, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105302</LineId>
+      <Text>Oyster Population, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105303</LineId>
+      <Text>Oyster Population, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105304</LineId>
+      <Text>Oyster Population, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001105337</LineId>
+      <Text>Sturgeon Population, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105334</LineId>
+      <Text>Sturgeon Population, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105335</LineId>
+      <Text>Sturgeon Population, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105336</LineId>
+      <Text>Sturgeon Population, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001105517</LineId>
+      <Text>Barley Fertility, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105514</LineId>
+      <Text>Barley Fertility, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105515</LineId>
+      <Text>Barley Fertility, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105549</LineId>
+      <Text>Herbs Fertility, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105546</LineId>
+      <Text>Herbs Fertility, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105547</LineId>
+      <Text>Herbs Fertility, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105548</LineId>
+      <Text>Herbs Fertility, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001105581</LineId>
+      <Text>Dye Plant Fertility, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105578</LineId>
+      <Text>Dye Plant Fertility, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105579</LineId>
+      <Text>Dye Plant Fertility, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105580</LineId>
+      <Text>Dye Plant Fertility, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001105613</LineId>
+      <Text>Saltwort Fertility, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105610</LineId>
+      <Text>Saltwort Fertility, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105611</LineId>
+      <Text>Saltwort Fertility, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105612</LineId>
+      <Text>Saltwort Fertility, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001105645</LineId>
+      <Text>Beaver Population, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105642</LineId>
+      <Text>Beaver Population, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105643</LineId>
+      <Text>Beaver Population, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105644</LineId>
+      <Text>Beaver Population, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001105677</LineId>
+      <Text>Pony Population, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105674</LineId>
+      <Text>Pony Population, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105675</LineId>
+      <Text>Pony Population, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105676</LineId>
+      <Text>Pony Population, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001105709</LineId>
+      <Text>Flax Fertility, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105706</LineId>
+      <Text>Flax Fertility, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105707</LineId>
+      <Text>Flax Fertility, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105708</LineId>
+      <Text>Flax Fertility, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001105741</LineId>
+      <Text>Small Bird Population, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105738</LineId>
+      <Text>Small Bird Population, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105739</LineId>
+      <Text>Small Bird Population, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105740</LineId>
+      <Text>Small Bird Population, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001105773</LineId>
+      <Text>Sea Shell Population, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105770</LineId>
+      <Text>Sea Shell Population, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105771</LineId>
+      <Text>Sea Shell Population, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105772</LineId>
+      <Text>Sea Shell Population, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001105805</LineId>
+      <Text>Resin Fertility, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105802</LineId>
+      <Text>Resin Fertility, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105803</LineId>
+      <Text>Resin Fertility, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105804</LineId>
+      <Text>Resin Fertility, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001105837</LineId>
+      <Text>Crab Population, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105834</LineId>
+      <Text>Crab Population, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105835</LineId>
+      <Text>Crab Population, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105836</LineId>
+      <Text>Crab Population, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001105869</LineId>
+      <Text>Deer Population, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001105866</LineId>
+      <Text>Deer Population, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001105867</LineId>
+      <Text>Deer Population, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001105868</LineId>
+      <Text>Deer Population, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001106017</LineId>
+      <Text>Barley Fertility, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001106014</LineId>
+      <Text>Barley Fertility, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001106015</LineId>
+      <Text>Barley Fertility, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001106049</LineId>
+      <Text>Flax Fertility, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001106046</LineId>
+      <Text>Flax Fertility, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001106047</LineId>
+      <Text>Flax Fertility, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001106081</LineId>
+      <Text>Sesame Fertility, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001106078</LineId>
+      <Text>Sesame Fertility, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001106079</LineId>
+      <Text>Sesame Fertility, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001106080</LineId>
+      <Text>Sesame Fertility, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001106113</LineId>
+      <Text>Blue Lotus Fertility, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001106110</LineId>
+      <Text>Blue Lotus Fertility, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001106111</LineId>
+      <Text>Blue Lotus Fertility, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001106112</LineId>
+      <Text>Blue Lotus Fertility, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001106145</LineId>
+      <Text>Grape Fertility, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001106142</LineId>
+      <Text>Grape Fertility, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001106143</LineId>
+      <Text>Grape Fertility, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001106144</LineId>
+      <Text>Grape Fertility, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001106177</LineId>
+      <Text>Lavender Fertility, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001106174</LineId>
+      <Text>Lavender Fertility, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001106175</LineId>
+      <Text>Lavender Fertility, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001106176</LineId>
+      <Text>Lavender Fertility, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001106209</LineId>
+      <Text>Olive Fertility, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001106206</LineId>
+      <Text>Olive Fertility, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001106207</LineId>
+      <Text>Olive Fertility, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001106208</LineId>
+      <Text>Olive Fertility, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001106241</LineId>
+      <Text>Pomegranate Fertility, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001106238</LineId>
+      <Text>Pomegranate Fertility, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001106239</LineId>
+      <Text>Pomegranate Fertility, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001106240</LineId>
+      <Text>Pomegranate Fertility, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001106273</LineId>
+      <Text>Hippo Population, Rich</Text>
+    </Text>
+    <Text>
+      <LineId>2001106270</LineId>
+      <Text>Hippo Population, Good</Text>
+    </Text>
+    <Text>
+      <LineId>2001106271</LineId>
+      <Text>Hippo Population, Average</Text>
+    </Text>
+    <Text>
+      <LineId>2001106272</LineId>
+      <Text>Hippo Population, Poor</Text>
+    </Text>
+    <Text>
+      <LineId>2001106860</LineId>
+      <Text>Green Manuring</Text>
+    </Text>
+    <Text>
+      <LineId>2001106861</LineId>
+      <Text>Lupines, beans and vetch are ploughed under in place of dung.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106862</LineId>
+      <Text>Vineyard Trenching</Text>
+    </Text>
+    <Text>
+      <LineId>2001106863</LineId>
+      <Text>The ground is dug up to four feet deep before vines and trees are planted.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106864</LineId>
+      <Text>Repeated Ploughing</Text>
+    </Text>
+    <Text>
+      <LineId>2001106865</LineId>
+      <Text>Fields are ploughed in spring, again after midsummer and a third time before sowing.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106866</LineId>
+      <Text>Grafting</Text>
+    </Text>
+    <Text>
+      <LineId>2001106867</LineId>
+      <Text>Olives, vines and fruit trees are grafted with the best stock.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106868</LineId>
+      <Text>Mago's Books in Latin</Text>
+    </Text>
+    <Text>
+      <LineId>2001106869</LineId>
+      <Text>The Senate had the Carthaginian Mago's twenty-eight books on farming put into Latin. On your Latium islands, Poor land is worked as Average and Average land as Good.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106870</LineId>
+      <Text>Dung Pits</Text>
+    </Text>
+    <Text>
+      <LineId>2001106871</LineId>
+      <Text>Two pits by the villa: fresh dung in one, rotted dung and hearth ash carted from the other.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106872</LineId>
+      <Text>Oyster Beds and Fishponds</Text>
+    </Text>
+    <Text>
+      <LineId>2001106873</LineId>
+      <Text>Oyster beds after Sergius Orata and sea ponds flushed by the tide.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106642</LineId>
+      <Text>Celtic Farms and Gatherers</Text>
+    </Text>
+    <Text>
+      <LineId>2001106644</LineId>
+      <Text>Romano-Celtic Farms and Gatherers</Text>
+    </Text>
+    <Text>
+      <LineId>2001106630</LineId>
+      <Text>Roofed Granges</Text>
+    </Text>
+    <Text>
+      <LineId>2001106631</LineId>
+      <Text>The Britons cut off only the ears, keep them in roofed granges and each day grind what has ripened.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106632</LineId>
+      <Text>The Gallic Reaper</Text>
+    </Text>
+    <Text>
+      <LineId>2001106633</LineId>
+      <Text>On the great estates of Gaul a toothed frame on two wheels, pushed by an ox yoked behind it, strips the ears from the stalks.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106634</LineId>
+      <Text>Reckoning by the Moon</Text>
+    </Text>
+    <Text>
+      <LineId>2001106635</LineId>
+      <Text>The Druids begin their months and years on the sixth day of the moon, and the work of the year follows it. On your Albion islands, Celtic producers work Poor land as Average and Average land as Good.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106636</LineId>
+      <Text>Corn-Drying Ovens</Text>
+    </Text>
+    <Text>
+      <LineId>2001106637</LineId>
+      <Text>In a wet land where grain ripens slowly, the villas dry their grain and malt in ovens of stone.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106638</LineId>
+      <Text>Fair Levies</Text>
+    </Text>
+    <Text>
+      <LineId>2001106639</LineId>
+      <Text>As Agricola did, the grain levy is shared fairly and the abuses invented for profit are ended.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106640</LineId>
+      <Text>Grain for the Rhine</Text>
+    </Text>
+    <Text>
+      <LineId>2001106641</LineId>
+      <Text>Julian built eight hundred vessels to bring Britain's grain to the Rhine. On your Albion islands, Romano-Celtic producers work Poor land as Average and Average land as Good.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106646</LineId>
+      <Text>Marling</Text>
+    </Text>
+    <Text>
+      <LineId>2001106647</LineId>
+      <Text>The Britons sink narrow shafts, often a hundred feet deep, to the white marl beneath their fields and spread it over the soil; one dressing serves for fifty years and more.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106648</LineId>
+      <Text>Midden Manuring</Text>
+    </Text>
+    <Text>
+      <LineId>2001106649</LineId>
+      <Text>Dung and the sweepings of the house go onto the midden, and the midden is carted out to the best fields; the broken pots in it still lie scattered there.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106442</LineId>
+      <Text>Egyptian Farms and Gatherers</Text>
+    </Text>
+    <Text>
+      <LineId>2001106444</LineId>
+      <Text>Greco-Roman Farms and Gatherers</Text>
+    </Text>
+    <Text>
+      <LineId>2001106430</LineId>
+      <Text>Treading in the Seed</Text>
+    </Text>
+    <Text>
+      <LineId>2001106431</LineId>
+      <Text>When the flood has left the fields, the farmer scatters his seed and turns his flocks in to tread it, and comes back four or five months later to reap.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106432</LineId>
+      <Text>Dams of Earth</Text>
+    </Text>
+    <Text>
+      <LineId>2001106433</LineId>
+      <Text>Small dams of earth keep the river off the fields, and cutting them lets it in again whenever the farmer chooses.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106434</LineId>
+      <Text>The Nilometer</Text>
+    </Text>
+    <Text>
+      <LineId>2001106435</LineId>
+      <Text>Marks in a well on the river's bank tell long beforehand how high the flood will rise, and the dykes and canals are made ready for it. On your Aegyptus islands, Egyptian producers work Poor land as Average and Average land as Good.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106436</LineId>
+      <Text>The Canals Cleared</Text>
+    </Text>
+    <Text>
+      <LineId>2001106437</LineId>
+      <Text>Augustus set his soldiers to clean out the Nile canals, choked with the mud of many years, so that Egypt might feed Rome.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106438</LineId>
+      <Text>Twelve Cubits Suffice</Text>
+    </Text>
+    <Text>
+      <LineId>2001106439</LineId>
+      <Text>Under the prefect Petronius, canals and embankments brought the best harvest from a rise of twelve cubits, where fourteen had been needed before.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106440</LineId>
+      <Text>The Archimedean Screw</Text>
+    </Text>
+    <Text>
+      <LineId>2001106441</LineId>
+      <Text>A screw invented by Archimedes of Syracuse lifts the water over the whole of the Delta. On your Aegyptus islands, Greco-Roman producers work Poor land as Average and Average land as Good.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106448</LineId>
+      <Text>Byre Manure</Text>
+    </Text>
+    <Text>
+      <LineId>2001106449</LineId>
+      <Text>Dung from the byres and folds and ash from the kilns and ovens rot together in pits and are carted out to the Greco-Roman fields.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106446</LineId>
+      <Text>The Arsinoite Olive Groves</Text>
+    </Text>
+    <Text>
+      <LineId>2001106447</LineId>
+      <Text>Of all Egypt, only the Arsinoite nome is planted with large, full-grown olive trees that bear fine fruit.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106550</LineId>
+      <Text>Dung</Text>
+    </Text>
+    <Text>
+      <LineId>2001106551</LineId>
+      <Text>Ash</Text>
+    </Text>
+    <Text>
+      <LineId>2001106552</LineId>
+      <Text>Compost</Text>
+    </Text>
+    <Text>
+      <LineId>2001106553</LineId>
+      <Text>Dung Pits</Text>
+    </Text>
+    <Text>
+      <LineId>2001106554</LineId>
+      <Text>Two pits by the villa, as Columella keeps them: dung and hearth ash rot together into compost.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106555</LineId>
+      <Text>Compost Store</Text>
+    </Text>
+    <Text>
+      <LineId>2001106556</LineId>
+      <Text>Compost is carted out to the fields around it: farms and plantations within reach work 50% more while it is supplied.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106557</LineId>
+      <Text>Compost</Text>
+    </Text>
+    <Text>
+      <LineId>2001106558</LineId>
+      <Text>Dung from the pastures</Text>
+    </Text>
+    <Text>
+      <LineId>2001106559</LineId>
+      <Text>Ash from hearths and ovens</Text>
+    </Text>
+    <Text>
+      <LineId>2001106560</LineId>
+      <Text>Farm Supplies</Text>
+    </Text>
+    <Text>
+      <LineId>2001106561</LineId>
+      <Text>Marl</Text>
+    </Text>
+    <Text>
+      <LineId>2001106562</LineId>
+      <Text>Marl Pit</Text>
+    </Text>
+    <Text>
+      <LineId>2001106563</LineId>
+      <Text>A narrow shaft is sunk to the white marl, as the Britons do, and the marl is hauled up in baskets.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106564</LineId>
+      <Text>Marl Store</Text>
+    </Text>
+    <Text>
+      <LineId>2001106565</LineId>
+      <Text>Marl is spread on the Celtic fields around it: they work 25% more while it is supplied. One dressing lasts long, so a store needs little marl.</Text>
+    </Text>
+    <Text>
+      <LineId>2001106566</LineId>
+      <Text>Marl</Text>
+    </Text>
+    <Text>
+      <LineId>2001106567</LineId>
+      <Text>Celtic Fields</Text>
+    </Text>
+    <Text>
+      <LineId>2001106568</LineId>
+      <Text>Romano-Celtic Fields</Text>
+    </Text>
+    <Text>
+      <LineId>2001106569</LineId>
+      <Text>Greco-Roman Fields</Text>
+    </Text>
+    <Text>
+      <LineId>2001106881</LineId>
+      <Text>Processing Time on this island</Text>
+    </Text>
+    <Text>
+      <LineId>2001106882</LineId>
+      <Text>Research: this land is worked one grade better.</Text>
+    </Text>
+  </ModOp>
+</ModOps>

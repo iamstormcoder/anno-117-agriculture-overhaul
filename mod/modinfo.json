@@ -1,0 +1,46 @@
+{
+  "Anno": 8,
+  "ModID": "agriculture-overhaul-iamstormcoder",
+  "Version": "1.0.0",
+  "Difficulty": "unchanged",
+  "GameSetup": {
+    "RequiresNewGame": true,
+    "SafeToRemove": false,
+    "Multiplayer": false,
+    "Campaign": false
+  },
+  "Dependencies": {
+    "Require": [],
+    "Optional": [],
+    "LoadAfter": [
+      "rl-latium-khayi",
+      "rl-albion-khayi",
+      "rl-aegyptus-khayi",
+      "rl-a405crabfeast-khayi",
+      "rl-huntingcabin-khayi",
+      "rl-raw-sulfur-khayi",
+      "rl-raw-emeralds-khayi"
+    ],
+    "Deprecate": [],
+    "Incompatible": []
+  },
+  "Category": {
+    "English": "Gameplay"
+  },
+  "ModName": {
+    "English": "Agriculture Overhaul"
+  },
+  "Description": {
+    "English": "Farm and fishing land comes in grades: Rich, Good, Average and Poor, dealt so that an island's land is worth about half again what it is in the base game. Grapes, olives, flax and wheat grow on every Latium island, barley on every Albion island, and barley and flax on every Aegyptus island, at Average or better. New Economy techs raise farms, plantations and fisheries, and Mago's Books in Latin works your Poor and Average land one grade better. Dung from pastures and ash from kitchens and bakeries rot into compost in the Dung Pits; a Compost Store raises the farms and plantations around it by 50%. In Albion the techs and the fertiliser come in a Celtic path (marl) and a Romano-Celtic one (compost); in Aegyptus the techs come in an Egyptian and a Greco-Roman path in Dawn of the Delta's research, where Olive Fertility now raises olive groves instead of planting olives everywhere; the Greco-Roman path also has compost, while the Egyptian fields have the flood and the DLC's dovecote. The build menu's tooltip shows a building's land grade and processing time on the island in view; while any mod changes tooltips, the game's mod loader may damage the chariot racers' stats tooltips. With Khayi's Roman Life, its crabs and deer are graded Albion products that the Celtic techs reach, and its sulfur and emeralds are dealt as Roman Life deals them. Works alone or with Mining Overhaul. Latium, Albion and, with Dawn of the Delta, Aegyptus."
+  },
+  "CreatorName": "iamstormcoder",
+  "Scripts": {
+    "Modules": [
+      "script/agriculture-overhaul-iamstormcoder.lua",
+      "script/agriculture-overhaul-products.lua",
+      "script/agriculture-overhaul-core.lua"
+    ],
+    "Init": "AgricultureOverhaul = require(\"agriculture-overhaul-iamstormcoder\")",
+    "Tick": "AgricultureOverhaul:Tick()"
+  }
+}
